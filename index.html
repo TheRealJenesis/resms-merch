@@ -1,0 +1,305 @@
+<!DOCTYPE html> 
+
+<html lang="en"> 
+
+<head> 
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+
+    <title>Ravens Gear Shop - School Spirit Apparel</title> 
+
+    <!-- Load Tailwind CSS --> 
+
+    <script src="https://cdn.tailwindcss.com"></script> 
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet"> 
+
+    <style> 
+
+        /* Custom colors based on a sporty red and deep black for the Ravens */ 
+
+        :root { 
+
+            --raven-red: #D50000; /* Deep, bold red */ 
+
+            --raven-black: #1A1A1A; /* Near-black */ 
+
+        } 
+
+        .text-raven-red { color: var(--raven-red); } 
+
+        .bg-raven-red { background-color: var(--raven-red); } 
+
+        .bg-raven-black { background-color: var(--raven-black); } 
+
+        .font-inter { font-family: 'Inter', sans-serif; } 
+
+    </style> 
+
+</head> 
+
+<body class="bg-gray-100 font-inter min-h-screen flex flex-col"> 
+
+ 
+
+    <!-- Header / Navigation Bar --> 
+
+    <header class="bg-raven-black shadow-lg"> 
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center"> 
+
+            <h1 class="text-3xl font-extrabold tracking-tight text-white flex items-center"> 
+
+                <!-- Simple Raven Icon (Placeholder) --> 
+
+                <svg class="w-8 h-8 mr-3 text-raven-red" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"> 
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19V6l12-3v13.75A2.75 2.75 0 0118.25 22H5.75A2.75 2.75 0 013 19.25V5.5L9 2v17zM9 6h12M9 6l-6 3M9 19v-5M12 21v-7"/> 
+
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11l-4 4-4-4"/> 
+
+                </svg> 
+
+                RAVENS GEAR SHOP 
+
+            </h1> 
+
+            <nav class="hidden md:flex space-x-6"> 
+
+                <a href="#" class="text-white hover:text-raven-red font-medium transition duration-150">Shop All</a> 
+
+                <a href="#" class="text-white hover:text-raven-red font-medium transition duration-150">T-Shirts</a> 
+
+                <a href="#" class="text-white hover:text-raven-red font-medium transition duration-150">Hoodies</a> 
+
+                <a href="#" class="text-white hover:text-raven-red font-medium transition duration-150">About</a> 
+
+            </nav> 
+
+            <button class="md:hidden text-white p-2 rounded-lg hover:bg-gray-800 transition duration-150"> 
+
+                 <!-- Hamburger Icon for Mobile --> 
+
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg> 
+
+            </button> 
+
+        </div> 
+
+    </header> 
+
+ 
+
+    <!-- Main Content Area --> 
+
+    <main class="flex-grow"> 
+
+        <!-- Hero Section --> 
+
+        <div class="bg-white py-16 sm:py-24"> 
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center"> 
+
+                <h2 class="text-5xl sm:text-6xl font-extrabold text-gray-900 mb-4"> 
+
+                    Show Your <span class="text-raven-red">RAVEN PRIDE</span> 
+
+                </h2> 
+
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto mb-8"> 
+
+                    Get the official gear to support your team! Every purchase directly supports school initiatives. 
+
+                </p> 
+
+                <div class="space-x-4"> 
+
+                    <a href="#featured" class="bg-raven-red text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-red-700 transition duration-300 transform hover:scale-105"> 
+
+                        Shop Now 
+
+                    </a> 
+
+                    <a href="#" class="bg-white text-raven-black border-2 border-raven-black font-bold py-3 px-8 rounded-lg shadow-md hover:bg-gray-200 transition duration-300"> 
+
+                        View All Designs 
+
+                    </a> 
+
+                </div> 
+
+            </div> 
+
+        </div> 
+
+ 
+
+        <!-- Featured Products Section --> 
+
+        <section id="featured" class="py-16 bg-gray-100"> 
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> 
+
+                <h3 class="text-3xl font-bold text-gray-900 mb-10 border-b-2 border-raven-red pb-2 inline-block">Featured Gear</h3> 
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"> 
+
+ 
+
+                    <!-- Product Card 1: The Red Classic Tee --> 
+
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300"> 
+
+                        <img src="https://placehold.co/600x600/D50000/ffffff?text=RAVENS+TEE" alt="Classic Red Ravens T-Shirt" class="w-full h-64 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x600/D50000/ffffff?text=CLASSIC+RED';" /> 
+
+                        <div class="p-6"> 
+
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">The Classic Red Raven Tee</h4> 
+
+                            <p class="text-gray-600 mb-4 text-sm">Official school red, comfortable fit. Perfect for game days.</p> 
+
+                            <div class="flex justify-between items-center"> 
+
+                                <span class="text-2xl font-extrabold text-raven-red">$24.99</span> 
+
+                                <button class="bg-raven-black text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-700 transition duration-150"> 
+
+                                    Add to Cart 
+
+                                </button> 
+
+                            </div> 
+
+                        </div> 
+
+                    </div> 
+
+ 
+
+                    <!-- Product Card 2: Black Hoodie --> 
+
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300"> 
+
+                        <img src="https://placehold.co/600x600/1A1A1A/ffffff?text=RAVENS+HOODIE" alt="Black Ravens Hoodie" class="w-full h-64 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x600/1A1A1A/ffffff?text=BLACK+HOODIE';" /> 
+
+                        <div class="p-6"> 
+
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Raven Logo Hoodie (Black)</h4> 
+
+                            <p class="text-gray-600 mb-4 text-sm">Heavyweight fleece for cold stadium nights. Raven logo on chest.</p> 
+
+                            <div class="flex justify-between items-center"> 
+
+                                <span class="text-2xl font-extrabold text-raven-red">$49.99</span> 
+
+                                <button class="bg-raven-black text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-700 transition duration-150"> 
+
+                                    Add to Cart 
+
+                                </button> 
+
+                            </div> 
+
+                        </div> 
+
+                    </div> 
+
+ 
+
+                    <!-- Product Card 3: White Minimalist Tee --> 
+
+                    <div class="bg-white rounded-xl shadow-xl overflow-hidden transform hover:scale-[1.02] transition duration-300"> 
+
+                        <img src="https://placehold.co/600x600/FFFFFF/1A1A1A?text=MINIMALIST+TEE" alt="White Minimalist Ravens T-Shirt" class="w-full h-64 object-cover" onerror="this.onerror=null;this.src='https://placehold.co/600x600/FFFFFF/1A1A1A?text=WHITE+TEE';" /> 
+
+                        <div class="p-6"> 
+
+                            <h4 class="text-xl font-semibold text-gray-900 mb-2">Minimalist Raven Crest Tee</h4> 
+
+                            <p class="text-gray-600 mb-4 text-sm">Clean white look with a small, stylized raven crest.</p> 
+
+                            <div class="flex justify-between items-center"> 
+
+                                <span class="text-2xl font-extrabold text-raven-red">$26.99</span> 
+
+                                <button class="bg-raven-black text-white px-4 py-2 rounded-full text-sm font-medium hover:bg-gray-700 transition duration-150"> 
+
+                                    Add to Cart 
+
+                                </button> 
+
+                            </div> 
+
+                        </div> 
+
+                    </div> 
+
+ 
+
+                </div> 
+
+            </div> 
+
+        </section> 
+
+ 
+
+        <!-- Call to Action Section --> 
+
+        <section class="bg-raven-red py-12"> 
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white"> 
+
+                <h3 class="text-3xl font-bold mb-4">Launch Day Special: Get 10% Off Your First Order!</h3> 
+
+                <p class="text-xl mb-6">Use code: GO RAVENS at checkout.</p> 
+
+                <a href="#" class="bg-white text-raven-red font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-gray-200 transition duration-300"> 
+
+                    START SHOPPING 
+
+                </a> 
+
+            </div> 
+
+        </section> 
+
+    </main> 
+
+ 
+
+    <!-- Footer --> 
+
+    <footer class="bg-raven-black py-8"> 
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400 text-sm"> 
+
+            <p>&copy; 2025 Ravens Gear Shop. Powered by Printify.</p> 
+
+            <div class="mt-2 space-x-4"> 
+
+                <a href="#" class="hover:text-raven-red">FAQ</a> 
+
+                <a href="#" class="hover:text-raven-red">Contact</a> 
+
+                <a href="#" class="hover:text-raven-red">Policy</a> 
+
+            </div> 
+
+        </div> 
+
+    </footer> 
+
+</body> 
+
+</html> 
+
+ 
+
+ 
+
+ 
+
+  
